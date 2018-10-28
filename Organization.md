@@ -38,10 +38,12 @@ Made possible by all these lovely people & organizations
 🔗 [Open Call Discussion](https://docs.google.com/document/d/1o4ukBsxbFMK_moLaRhrz3RGTI8wNu1yHcE6VB9C_fss/edit#heading=h.n5qxhf4vb3mh)
 
 
-### Budget
+### Budget & Support
 
 🔗 [Budget Information Discussion](https://docs.google.com/document/d/1QfoW12ez1QU2xaMjphm-Uo4TcfQPvO8jH8vcoRtawbo/)
 🔗💸 [Budget Breakdown](https://docs.google.com/spreadsheets/d/1fOhYuVe0giVM8RUIuDmndmJ4jhD6hiskzlXUUB0fJfY/edit#gid=0)
+
+☎️ [Reach out to sponsors/supporters template email](https://docs.google.com/document/d/1Z3ZfC39VAAyX0Kt2P9O7-oZtFbccN9eTRJu4KkUV49c/)
 
 ### Funding & Support Reachout Checklist
 
