@@ -32,6 +32,9 @@ Made possible by all these lovely people & organizations
 
 🔗 [Budget Information Discussion](https://docs.google.com/document/d/1QfoW12ez1QU2xaMjphm-Uo4TcfQPvO8jH8vcoRtawbo/edit)
 
+### Open Call / Themes 
+
+🔗 [Open Call Discussion](https://docs.google.com/document/d/1o4ukBsxbFMK_moLaRhrz3RGTI8wNu1yHcE6VB9C_fss/edit#heading=h.n5qxhf4vb3mh)
 
 
 ### References
