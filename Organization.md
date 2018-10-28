@@ -30,11 +30,8 @@ Made possible by all these lovely people & organizations
 
 ### Budget
 
-[]()
+🔗 [Budget Information Discussion](https://docs.google.com/document/d/1QfoW12ez1QU2xaMjphm-Uo4TcfQPvO8jH8vcoRtawbo/edit)
 
-### Budget
-
-[]()
 
 
 ### References
